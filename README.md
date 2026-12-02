@@ -20,7 +20,7 @@ Small servers that take what [SpecStream](https://specstream.ai/monitoring?src=g
 | [Permits Monitor](https://specstream.ai/permits-monitor) | `permits` | Building permits 160,570; commercial permits of $250K and more 49,107 | $499 one metro, $1,500 commercial across every metro, $3,000 every city and class |
 | [New Trucking Carriers Monitor](https://specstream.ai/carriers-monitor) | `carriers` | Carriers FMCSA registered in the last 30 days, 10,761 | $199 one state, $499 all US |
 
-Each monitor is paid by card on its page, with no account, and canceled anytime. Every week it mails a link to that week's new rows, `https://specstream.ai/data/order/<order id>?token=<token>`, readable as CSV and JSON, and as Excel up to its row limit. [`monitors.json`](monitors.json) lists each monitor's page, its feed, its sample lists and its prices.
+Each monitor is paid monthly by card on its page and canceled anytime. Every week it mails a link to that week's new rows, `https://specstream.ai/data/order/<order id>?token=<token>`, readable as CSV and JSON, and as Excel up to its row limit. [`monitors.json`](monitors.json) lists each monitor's page, its feed, its sample lists and its prices.
 
 ## Run
 
