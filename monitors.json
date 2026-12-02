@@ -1,0 +1,124 @@
+[
+  {
+    "monitor": "form-d",
+    "name": "SEC Form D Feed",
+    "page": "https://specstream.ai/sec-form-d-feed",
+    "feeds": "https://specstream.ai/v1/data/form-d/feeds",
+    "samples": [
+      "/data/form-d"
+    ],
+    "prices_usd_month": {
+      "one state or industry": 199,
+      "all US": 499
+    },
+    "headline_column": "Company",
+    "amount_column": "Offering amount"
+  },
+  {
+    "monitor": "fda",
+    "name": "FDA Monitor",
+    "page": "https://specstream.ai/fda-monitor",
+    "feeds": "https://specstream.ai/v1/data/fda/feeds",
+    "samples": [
+      "/data/fda-clearances",
+      "/data/fda-warning-letters",
+      "/data/recalls"
+    ],
+    "prices_usd_month": {
+      "one specialty panel or product code": 199,
+      "all of it": 499
+    }
+  },
+  {
+    "monitor": "tenders",
+    "name": "Public Tenders Monitor",
+    "page": "https://specstream.ai/tenders-monitor",
+    "feeds": "https://specstream.ai/v1/data/tenders/feeds",
+    "samples": [
+      "/data/tenders"
+    ],
+    "prices_usd_month": {
+      "one country or CPV sector": 199,
+      "all of Europe and the UK": 499
+    },
+    "headline_column": "Tender",
+    "amount_column": "Estimated value"
+  },
+  {
+    "monitor": "sanctions",
+    "name": "Sanctions Monitor",
+    "page": "https://specstream.ai/sanctions-monitor",
+    "feeds": "https://specstream.ai/v1/data/sanctions/feeds",
+    "samples": [
+      "/data/global-sanctions/authority/eu",
+      "/data/global-sanctions/authority/uk",
+      "/data/sanctions"
+    ],
+    "prices_usd_month": {
+      "one authority": 199,
+      "all three": 499
+    },
+    "headline_column": "Name"
+  },
+  {
+    "monitor": "tech-stack",
+    "name": "Tech Stack Monitor",
+    "page": "https://specstream.ai/tech-stack-monitor",
+    "feeds": "https://specstream.ai/v1/data/tech-stack/feeds",
+    "samples": [
+      "/data/tech-stack",
+      "/data/subprocessors"
+    ],
+    "prices_usd_month": {
+      "one technology": 199,
+      "all of them": 499
+    }
+  },
+  {
+    "monitor": "subprocessors",
+    "name": "Subprocessor Monitor",
+    "page": "https://specstream.ai/subprocessor-monitor",
+    "feeds": "https://specstream.ai/v1/data/subprocessors/feeds",
+    "samples": [
+      "/data/subprocessors"
+    ],
+    "prices_usd_month": {
+      "one vendor": 299,
+      "up to 5 vendors": 699,
+      "the full graph": 1500
+    },
+    "headline_column": "Company"
+  },
+  {
+    "monitor": "permits",
+    "name": "Permits Monitor",
+    "page": "https://specstream.ai/permits-monitor",
+    "feeds": "https://specstream.ai/v1/data/permits/feeds",
+    "samples": [
+      "/data/building-permits",
+      "/data/commercial-permits"
+    ],
+    "prices_usd_month": {
+      "one metro": 499,
+      "commercial permits across every metro": 1500,
+      "every city and permit class": 3000
+    },
+    "headline_column": "Address",
+    "amount_column": "Value"
+  },
+  {
+    "monitor": "carriers",
+    "name": "New Trucking Carriers Monitor",
+    "page": "https://specstream.ai/carriers-monitor",
+    "feeds": "https://specstream.ai/v1/data/carriers/feeds",
+    "samples": [
+      "/data/carriers/new"
+    ],
+    "prices_usd_month": {
+      "one state": 199,
+      "all US": 499
+    },
+    "headline_column": "Legal name",
+    "amount_column": "Power units"
+  }
+]
